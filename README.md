@@ -32,5 +32,3 @@ To run it on Android or iPhone, first create the platform folders with `flutter 
 | `lib/shared.dart` | Messages, visits and profile |
 | `lib/pin.dart` | The parent PIN |
 | `lib/ui.dart` | Small pieces used on every screen |
-
-`WelcomeBackScreen.dart` is the first version of the app, kept for reference.
